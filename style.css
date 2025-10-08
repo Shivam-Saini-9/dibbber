@@ -1,0 +1,313 @@
+@font-face {
+    font-family: dib;
+    src: url(./dib.woff2);
+}
+
+@font-face {
+    font-family: mona;
+    src: url(./mona.woff2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: dib;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: #ffffff;
+
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    font-family: mona, sans-serif;
+}
+
+.nav .left{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 10px 20px;
+}
+
+
+.nav .left svg{
+    height: 30px;
+    width: 100px;
+}
+
+.nav .left a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: mona, sans-serif;
+}
+
+.nav .left a i{
+    font-size: 20px;
+    vertical-align: middle;
+}
+
+.nav .right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+.nav .right .login{
+    padding: 10px 25px;
+    border: 2px solid black;
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: mona, sans-serif;
+}
+
+
+.nav .right .signup{
+    padding: 13px 25px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: mona, sans-serif;
+}
+
+.center{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5% ;
+}
+
+.center .left{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.center .left .search input{
+    width: 90%;
+    padding: 15px 20px;
+    border: 2px solid pink;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: mona, sans-serif;
+    outline: none;
+}
+.center .left .search button{
+    position: relative;
+    right: 50px;
+    padding: 10px 10px;
+    border: none;
+    background-color: pink;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: mona, sans-serif;
+}
+
+.center .left .buttons{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.center .left .buttons button{
+    padding: 8px 12px;
+    border: none;
+    background-color: white;
+    color: black;
+    border: 1px solid rgba(128, 128, 128, 0.226);
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: mona, sans-serif;
+}
+
+.center .left .buttons button:hover{
+    background: #e7e5e565;
+    color: black;
+}
+
+.center .left .buttons h5{
+    font-size: 16px;
+}
+
+
+.center .left .box1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+}
+
+.center .left .box1 h1{
+    font-size: 50px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: black;
+}
+
+.center .left .box1 p{
+    font-size: 18px;
+    color: black;
+    line-height: 1.5;
+    font-family: mona, sans-serif;
+    font-weight: 400;
+}
+
+.center .left .box1 button{
+    padding: 10px 15px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: mona, sans-serif;
+}
+
+.center .left .box1 button:hover{
+    background: #e7e5e565;
+    color: black;
+}
+
+.center .left .box1 .shots{
+    background: #000;
+    color: #fff;
+    border: none;
+}
+
+.center .right{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.center .right video{
+    width: 90%;
+    border-radius: 20px;
+}
+
+.midbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5%;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.midbar h3{
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(128, 128, 128, 0.521);
+    font-family: mona, sans-serif;
+}
+
+.midbar .button{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.midbar .button button{
+    padding: 8px 12px;
+    border: none;
+    background-color: white;
+    color: black;
+    border: 1px solid rgba(128, 128, 128, 0.521);
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: mona, sans-serif;
+}
+
+.cards{
+    padding: 0 5%;
+    margin-top: 100px;
+    display: flex;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+
+.cards .card{
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+}
+
+.cards .card img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.cards .card:hover{
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+.cards .card:hover .bottom{
+    transform: translateY(-100%);
+    transition: all 0.3s ease-in-out;
+
+}
+
+.cards .card .bottom{
+    height: 30%;
+    width: 100%;
+    background: linear-gradient(transparent, black);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+
+.cards .card .bottom .icon{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cards .card .bottom .icon i{
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.205);
+}
